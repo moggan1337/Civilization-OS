@@ -1,0 +1,22 @@
+{
+  "name": "baseline",
+  "description": "A stable mixed economy as a reference path.",
+  "seed": 42,
+  "start_year": 2025,
+  "ticks_per_year": 1,
+  "initial": {
+    "agents": 2000,
+    "initial_wealth_mu": 1.0,
+    "initial_wealth_sigma": 0.8
+  },
+  "params": {
+    "capital_share": 0.35,
+    "capital_depreciation": 0.06,
+    "tax_rate": 0.25,
+    "redistribution": 0.5,
+    "rnd_intensity": 0.025,
+    "breakthrough_rate": 0.04,
+    "education_investment": 0.45,
+    "birth_rate": 0.045
+  }
+}
