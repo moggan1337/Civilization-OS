@@ -1,0 +1,20 @@
+{
+  "name": "tech_boom",
+  "description": "Heavy R&D investment, fast diffusion, frequent breakthroughs.",
+  "seed": 7,
+  "start_year": 2025,
+  "ticks_per_year": 1,
+  "initial": {
+    "agents": 2000
+  },
+  "params": {
+    "rnd_intensity": 0.07,
+    "research_yield": 0.6,
+    "breakthrough_rate": 0.09,
+    "breakthrough_size": 0.06,
+    "tech_diffusion": 0.25,
+    "education_investment": 0.7,
+    "tax_rate": 0.28,
+    "redistribution": 0.5
+  }
+}
